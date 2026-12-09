@@ -1,0 +1,14 @@
+{
+  "name": "talentmatch-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI resume screening and job matching with TF-IDF, cosine similarity, PDF and Word parsing, and optional MySQL.",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --prefix backend run dev",
+    "client": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
